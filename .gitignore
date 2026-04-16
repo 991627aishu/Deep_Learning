@@ -1,0 +1,12 @@
+# Ignore model files
+*.keras
+*.h5
+*.pkl
+
+# Ignore datasets
+data/
+results/
+
+# Ignore system files
+__pycache__/
+*.pyc
